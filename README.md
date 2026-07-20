@@ -1,6 +1,8 @@
 # Determining the set of significant genes in mice uveitis models using the Generalized Permutation Framework
 This repository contains a machine learning approach to determining the most significant genes for biological events, especially in cases when covariates far outnumber sample size. The method was applied *in silico* to predicting the most significant genes for stages of primed mycobacterial uveitis (PMU) in mice models.
 
+**[Official abstract](https://iovs.arvojournals.org/article.aspx?articleid=2813062)**
+
 ## Existing concerns
 When there are far more covariates than number of samples, the curse of dimensionality presents itself, the phenomenon in which model effectiveness deteriorates due to high dimensional data. Classification models can be used in high dimensional data, however they do not provide reliable confidence intervals, calling for the need of statistical approaches to validating feature importance.
 
